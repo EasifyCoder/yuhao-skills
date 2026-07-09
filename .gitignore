@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Generated artifacts
+**/html/
+**/styles/
+**/.DS_Store
+
+# Local outputs
+*.tmp
+*.log
